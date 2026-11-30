@@ -5,12 +5,14 @@
 5) Membership (in, not in)
 6) Ternary (val1 if cond1 else cond2)
 7) Bitwise  (&,|, ^, ~,  >>, <<)
+8) Identity (is, is not)
 
 
-& : bitwise and
+
+& : bitwise and             
 | : bitwise or
 ~ : bitwise not
 ^ : bitwise xor
 
->> : bitwise left shift   
-<< : bitwise right shift
+>> : bitwise right shift   
+<< : bitwise left shift

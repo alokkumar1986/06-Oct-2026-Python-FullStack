@@ -1,0 +1,66 @@
+Control Flow : 
+
+
+In python program execution is always top to bottom one line after another. But in case we want to just from one line to a line at the bottom, then we use control flow statements
+
+
+
+Control Flow :
+
+1) Conditional Statement (if, elif, else)
+2) Iterative Statement (for, while)
+3) Transfer Statement  (break, continue, pass)
+
+
+Conditional Statement : 
+
+The flow of program execution is based on conditions.
+
+1) if 
+
+if condition :
+   statement1
+   statement2
+statement3
+
+if condition is True, then statement1, statement2 and finally statement3 will execute
+
+if condition is False, then only statement3 will execute. 
+
+2) if else
+
+if condition :
+   statement1
+   statement2
+else:
+   statement3
+   statement4
+statement5
+
+if condition is True, then statement1, statement2 and finally statement5 will execute
+
+if condition is False,  then statement3, statement4 and finally statement5 will execute
+
+3) if elif else
+
+if condition :
+   statement1
+   statement2
+elif condition1:
+   statement3
+   statement4
+else:
+   statement5
+   statement6
+statement7
+
+if condition is True, then statement1, statement2 and finally statement7 will execute
+
+if condition is False and condition1 is True  then statement3, statement4 and finally statement7 will execute
+
+if condition is False and condition1 is False  then statement5, statement6 and finally statement7 will execute
+
+
+
+
+
