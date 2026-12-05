@@ -7,7 +7,7 @@ In python program execution is always top to bottom one line after another. But 
 
 Control Flow :
 
-1) Conditional Statement (if, elif, else)
+1) Conditional Statement (if, elif, else) (decision making statement)
 2) Iterative Statement (for, while)
 3) Transfer Statement  (break, continue, pass)
 
@@ -59,6 +59,56 @@ if condition is True, then statement1, statement2 and finally statement7 will ex
 if condition is False and condition1 is True  then statement3, statement4 and finally statement7 will execute
 
 if condition is False and condition1 is False  then statement5, statement6 and finally statement7 will execute
+
+
+example :
+
+num = int(input('Enter a number :'))
+if num%2==0:
+  print('Number is Even')
+
+
+4) Nested if else:
+
+if condition:
+   if condition1:
+      statement1
+   else:
+      statement2
+else:
+   statement3
+statement5
+
+
+* Iterartive statement :
+
+1) for loop 
+2) while loop
+
+A group of statement will be executed a number of times.
+
+for I in range(10):  //list, tuple, set, dict, string, range()
+   print(I)
+
+output: 
+0....9
+
+example :
+ 
+while condition:
+   print()
+
+Note: condition is very important, if it stays True, the program will continue execute infinite times. So we should make the condition False after certain time.
+
+
+
+
+
+
+
+
+
+
 
 
 
