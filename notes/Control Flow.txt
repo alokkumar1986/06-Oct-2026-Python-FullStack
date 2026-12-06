@@ -101,16 +101,47 @@ while condition:
 Note: condition is very important, if it stays True, the program will continue execute infinite times. So we should make the condition False after certain time.
 
 
+1)Calculate electricity bill: first 100 units ₹5/unit, next 100 ₹7/unit, above 200 ₹10/unit.
+2)Find factorial of a number
+3)Count vowels in a string
+4)Reverse a string
 
 
+*) Transfer Statement
+
+break : When we find break statement in a loop, the control goes out of the loop.
+
+example :
+
+for I in range(10):
+   if I==3:
+      break
+   print(I)
+
+for I in range(10):
+   print(I)
+   if I==3:
+      break
+   
+continue : When we find a continue inside a loop, it skips that iteration and moves to next iteration.
 
 
+for I in range(10):
+   if I%3==0:
+      continue
+   print(I)
 
 
+pass : This statement always comes in a blank loop or blank decision making statement.
+
+for I in range(10):
+  pass
+print('loop End')
 
 
-
-
+if I == 10:
+  pass
+print('Decision End')
 
 
 
