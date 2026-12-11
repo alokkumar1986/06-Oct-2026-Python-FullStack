@@ -1,0 +1,232 @@
+function/method : 
+#============================
+print()
+type()
+id()
+isinstance()
+
+function is a block of code written with a name and a suffix keyword "def" and prefix ().  
+
+A function has two parts. 
+
+1) function definition
+2) function call
+
+
+def showName():  //function definition 
+   print('Name is Aptech')
+
+showName() //function call
+
+There are two types of functions: 
+
+1) predefined (print(), id(), type(), isinstance())
+2) user-defined (showName())
+
+In our program, we only use predefined function calls, whose definition are in python librarry.
+
+but we write both function definition and call for user-defined functions in our program.
+
+Why function: 
+#===============
+When we need to use a group statement repeatedly, we can put them in a function and call the function the number of times we require.
+Hence it avoid writing more code and allows code reusability.
+
+Note : In our program, we must write function definition before calling function.
+
+#write a program to print your name using function.
+
+def printName():
+   print('Alok')
+
+printName()
+
+printName : The name of the function given by user. It should be a meaningful name. The name should be same in both definition and call.
+
+In both function call and definition, we must write () after function name.
+
+
+#write a program to print your address using function.
+
+def printAddress():
+  print('At : Laxmisagar')
+  print('Dist : Khurda')
+  print('PIN : 761006')
+  print('Odisha')
+
+printAddress()
+
+
+arguments and parameters :
+
+A function may have arguments and parameters or may not have.
+
+When we pass values in function call, it is called arguments whereas these values are received in function definition using same set variables called parameters.
+
+The number of arguments in function call must be same as number of parameters in function definition. The arguments must be received in parameters as per their order.
+
+
+types of arguments :
+
+1) default parameter
+2) positional arguments
+3) keyword arguments
+4) variable length
+
+
+Default parameter :
+
+*)When we don't pass same number of arguments and still program runs and gives you output by placing a default value in function parameter is called default argument.
+
+Note : default value assigned to parameter should be from right to left which means if I set default for two arguments, it should be num2 and op
+
+example :
+
+def showDetails(make, model, year=2026):
+    print('Make :', make)
+    print('Model :', model) 
+    print('Year :', year)  
+
+showDetails('Suzuki', 'Vitara', 2025)
+
+showDetails('Hyundai', 'Creta')
+
+
+*) Positional Argument:
+
+When we pass values from function call to function definition, the values are assigned to parameters in the function definition as per their order.  If we change the order, as per their position the value will be assigned to parameter.
+
+example :
+
+def showDetails(make, model, year=2026):
+    print('Make :', make)
+    print('Model :', model) 
+    print('Year :', year)  
+
+showDetails('Vitara', 'Suzuki',  2025)
+
+*) Keyword Arguments: 
+
+When we pass values using keyword, as per keyword the values are assigned to parameter which matches the keyword. Hence in this case, if we change the order the position is not required.
+
+def showDetails(make, model, year=2026):
+    print('Make :', make)
+    print('Model :', model) 
+    print('Year :', year)  
+
+showDetails(model='Vitara',   year=2025, make='Suzuki')
+
+*) variable length : 
+
+1) only Positioanl :
+
+def showDetails(make, model, year):
+    print('Make :', make)
+    print('Model :', model) 
+    print('Year :', year)  
+
+showDetails('Vitara', 'Suzuki', 2025)
+
+
+2) Only keyword  :
+
+
+def showDetails(make, model, year):
+    print('Make :', make)
+    print('Model :', model) 
+    print('Year :', year)  
+
+showDetails(make='Vitara', year=2025, model='Suzuki')
+
+
+3)Positional and keyword:
+
+def showDetails(make, model, year):
+    print('Make :', make)
+    print('Model :', model) 
+    print('Year :', year)  
+
+showDetails('Vitara', year=2025, model='Suzuki')
+
+
+*) *args 
+
+This is special parameter which can hold any number arguments passed from function call. These values are stored in args as a tuple. Here the values should be passed like positional arguments.
+
+def showDetails(*args):
+    print('Make :', args[0])
+    print('Model :', args[1]) 
+    print('Year :', args[2])  
+
+showDetails('Vitara', 'Suzuki', 2025)
+
+*) **kwargs
+
+This is also a special parameter which can hold any number arguments passed from function call. These values are stored in kwargs as a dict. Here the values should be passed like keyword arguments
+
+def showDetails(**kwargs):
+    print('Make :', kwargs['make'])
+    print('Model :', kwargs['model']) 
+    print('Year :', kwargs['year'])  
+
+showDetails(make='Vitara', model='Suzuki', year=2025)
+
+
+def showDetails(*args, **kwargs):
+    print('Make :', args[0])
+    print('Model :', kwargs['model']) 
+    print('Year :', kwargs['year'])  
+
+showDetails('Vitara', model='Suzuki', year=2025)
+
+
+return in function :
+=============================
+
+Earlier all the functions we wrote were without return statement.
+
+But a function may return one or more values from a function. then we must use return statement.
+
+When we write return, the return values should assigned to a variable.
+
+example :
+
+def findSum(num1, num2):
+   return num1+num2
+
+sum = findSum(5, 10)
+print(sum)
+
+
+example :
+
+def findSum(num1, num2):
+   return num1+num2
+ 
+print(findSum(5, 10))
+
+lambda function:
+#====================
+
+lambda function is a abbreviated form of a function which has only one statement inside it.
+
+
+def findSum(num1, num2):
+   return num1+num2
+
+sum = findSum(5, 10)
+print(sum)
+
+syntax :
+functionname = lambda parameters : expression
+
+findSum = lambda num1, num2: num1+num2
+
+
+example:
+
+findSum =  lambda num1, num2 : num1+num2
+
+sum = findSum(5, 10)
+print(sum)
+
