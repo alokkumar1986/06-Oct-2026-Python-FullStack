@@ -1,0 +1,104 @@
+Lambda function :  abbreviated form a function which has only one statement
+
+def findResult(num1, num2):
+   return num1+num2
+
+
+sum = findResult(10, 20)
+print(sum)
+
++++++++++++++++++++++++++++++++++
+findResult = lambda num1,num2 : num1+num2
+
+sum = findResult(10, 20)
+print(sum)
++++++++++++++++++++++++++++++++++
+
+Higher order functions : There are few functions which works along with lambda function.  They are used to select, filter and find single result form a iterator.
+
+* map() : it transform each item of the iterator
+* filter() : it filters few items from the iterator when condition matches
+* reduce() : it finds a single result from iterator
+
+example :
+ l = list([1, 2, 3, 4, 5])
+ l1 = list(map(lambda i: i+2 ,l))
+ print(l1)
+
+example : 
+ l = list([1, 2, 3, 4, 5, 6, 7, 8])
+ l1 = list(filter(lambda i: i%2==0, l))
+ print(l1)
+
+example : 
+ l = list([1, 2, 3, 4, 5, 6, 7, 8])
+ max = reduce((lambda cur,nxt: cur if cur>nxt else nxt),l)
+ print(max)
+ 
+Scope : 
+
+Inside/outside of a function, the variables which can/cannot accessed that defines the scope of that variable.
+
+
+*) local scope : The variables defined inside a function, is accessible only within the function and those are local to function. Here scope is local scope.
+
+example :
+def showNum():
+  b = 10
+  print(b)
+
+showNum()
+print(b)
+
+Here b is local to showNum() and it can not be accessed outside
+
+*) global scope
+A variable which can be accessed anywhere in the program is called global variable or scope is global.
+
+example :
+def showNum():
+  global b 
+  b = 10
+  print(b)
+
+showNum()
+print(b)
+
+function recursion :
+#==========================
+When a function calls itself it call function recursion.
+
+example :
+def showNum():
+  b = 10
+  print(b)
+  showNum()
+
+showNum()
+
+
+This program will execute infinite times. So a function recursion works like a loop.
+
+Using function recursion we can write programs which uses loop.
+
+example :
+
+for i in range(1, 101):
+  print(i, end='')
+
+def showNum(a):
+  print(a, end='')
+  a = a+1
+  if a<101:
+    showNum(a)
+
+showNum(1)
+
+
+
+
+
+
+
+
+ 
