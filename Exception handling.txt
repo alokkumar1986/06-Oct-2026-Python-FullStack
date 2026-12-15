@@ -1,0 +1,44 @@
+Exception handling :
+#===================================
+
+example :
+
+num = int(input('Enter a number : '))
+num2 = int(input('Enter second number : '))
+print(num/num2)
+print('Program Ends')
+
+
+try  : the code which gives exception (mandatory)
+except : handles exception (mandatory)
+else : when there is no exception else blocks execute (optional)
+finally : it always executes (optional)
+
+Notes : 
+A program can have named exception or without named exception.
+
+num = int(input('Enter a number : '))
+num2 = int(input('Enter second number : '))
+try: 
+  print(num/num2)
+except ZerodivisionError:
+ print('num2 can not be zero')
+print('Program Ends')
+
+Notes : A program can have multiple named exepction.
+
+num = int(input('Enter a number : '))
+num2 = int(input('Enter second number : '))
+try: 
+  print(num/num2)
+except NameError:
+  print('Num2 is not defined')
+except ZeroDivisionError:
+ print('num2 can not be zero')
+print('Program Ends')
+
+Notes : A program can have multiple named exception along with default exception (without named). That default except will the last one.
+
+Notes : A program can not have more else blocks in eception handling
+
+Notes : A program should follow the order like try.. except...else ...finally
