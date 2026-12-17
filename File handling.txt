@@ -1,0 +1,53 @@
+File handling :
+
+The programs which allow us to create, read, write and delete files in your system is called as file handling programs.
+
+
+In python we can write programs which will create, read, write and delete files.
+
+open()
+close()
+
+example :
+1)
+f = open('filename', 'mode')
+
+filename : the name file with its directory
+
+mode : there are several modes which allows to perform action based on these mode
+
+'r' : read
+'a' : append
+'w' : write
+'x' : create
+
+
+
+Mode	Action	        Behavior if File Exists	    Behavior if File Doesn't Exist
+"r"	Read (Default) Opens for reading	Raises FileNotFoundError
+"w"	Write	       Overwrites existing content	Creates a new file
+"a"	Append	       Adds new data to the end	Creates a new file
+"x"	Create	       Raises FileExistsError	Creates a new file
+
+f.close()
+
+
+2) with open('filename', 'mode') as f
+
+
+example :
+
+
+read() : reads whole content of the file.
+readline() : reads a line
+
+#write program to read the content file and find number words in it.
+
+write() : write content to the file.
+
+
+
+
+
+
+

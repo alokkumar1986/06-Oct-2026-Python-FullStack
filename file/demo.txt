@@ -1,0 +1,6 @@
+1. Hi, This is a python read file.
+2. Hi, This is a python read file.
+3. Hi, This is a python read file.
+4. Hi, This is a python read file.This is the new line added to the file.
+
+This is the new line added to the file.
