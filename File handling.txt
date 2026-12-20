@@ -47,6 +47,95 @@ write() : write content to the file.
 
 
 
+open() :
+
+try :
+	f = open('demo.txt', 'r')
+except :
+        print('File Not found')
+else:
+	print(f.read())
+	f.close()
+
+
+try :
+  with open('demo.txt', 'r') as f:
+    print(f.read())
+except :
+  print('File not found')
+
+
+readline() : To read file contents line by line
+write() : w, a
+
+
+how to delete :
+
+import os
+
+if os.path.exists('demo.txt') :
+   os.remove('demo.txt')  
+else : 
+   print('File Not Exists')
+
+
+Folder Creation and deletion: 
+
+mkdir()
+rmdir()
+
+
+import os
+
+os.mkdir('file1')
+
+
+os.rmdir('file1')
+
+
+
+#write a program to read the content of the file and replace word 'is' with 'was'.
+
+demo.txt
+
+India is a democratic country. It is one of the developing country.
+
+
+try: 
+  with open('demo.txt', 'r') as f :
+    content = f.read()
+    words = content.split()
+    updated_words = ['was' if word=='is' else word for word in words]
+    updated_words = ' '.join(updated_words)
+except :
+  print('file not found')
+
+f = open('demo.txt', 'w')
+f.write(updated_words)
+f.close()
+
+    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
