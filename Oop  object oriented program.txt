@@ -1,0 +1,177 @@
+Oop : object oriented program 
+
+This is one type programming paradigm where we write program using class and object.
+
+Advantage :
+
+1) Code Reusability : 
+2) Code easier to write and maintain
+3) Code writing structured
+
+scripting :
+
+num1 = 10
+num2 = 20
+print(num1+num2)
+
+procedural :
+
+def showResult(a, b):
+  return a+b
+
+a = 10
+b = 20
+print(showResult(a, b))
+
+Object Oriented:
+
+class Result:
+  def showResult(self, a,b):
+    return a+b
+
+obj = Result()
+print(obj.showResult(10, 20))
+
+class is the structure where we define class members.
+
+method and variables are class member.
+
+Object is the instance of the class and we can access the members of the class using obj.
+
+
+example:
+
+class Member:
+  name = ''
+  age = 0
+  def __init__(self, a, b):
+    self.name= a
+    self.age = b
+
+
+obj = Member('Ram', 20)
+print(obj.name)
+print(obj.age)
+
+obj = Member('Shyam', 25)
+print(obj.name)
+print(obj.age)
+
+
+__init__() : it is a special method which is used to initialize the class member variable.
+
+It is called when object is created. self is current instance of the class which always used as first parameter in any function within a class.
+
+
+example :
+
+class Animal:
+  name = ''
+  sound = ''
+  def __init__(self, a, b):
+    self.name = a
+    self.sound = b
+  def animalSound(self):
+    print(self.name, self.sound)
+
+
+obj = Animal('Dog', 'barks')
+obj.animalSound()
+
+obj1 = Animal('Cat', 'Mew')
+obj1.animalSound()
+
+A class can contain one or more functions. One of the function is __init__(). In some class __init__() won't be there. But when we create an obj it is automatically gets called.
+
+
+create a class Person, add an __init__ method which will initialize name and age. And write a function to print Hello __, My age is ___.
+
+
+class Person:
+  def __init__(self, name, age):
+    self.name = name
+    self.age = age
+  def showPerson(self):
+    print('Hello', self.name,' My age is ', self.age)
+
+
+p1 = Person('Ram', 20)
+p1.showPerson()
+
+#==================================================
+
+Special Methods : 
+
+__init__()
+__str__()
+
+dunder methods
+
+
+class Person:
+  def __init__(self, name, age):
+    self.name = name
+    self.age = age
+  
+  def showPerson(self):
+    print('Hello', self.name,' My age is ', self.age)
+
+
+p1 = Person('Ram', 20)
+print(p1)
+
+
+__str__() must return a string. If it return anything else, python raise an typeError
+
+
+
+Create a class Square which has each side length = 10
+find its area.
+
+class Square:
+  def __init__(self, side):
+    self.side = side
+  def findArea():
+     return self.side*self.side
+
+
+s = Square(10)
+print('Area is ', findArea())
+
+
+Inheritance :
+
+This is one of the concept of oop. A class inherits all the properties of another class.
+
+The class from which the properties inherited is called parent class
+The class to which the properties inherited is called child class
+
+example :
+
+class Vehicle:
+   def __init__(self, make):
+      self.make = make
+      
+
+class Car(Vehicle):
+   def __init__(self, make, model):
+      super().__init__(make)
+      self.model = model
+   def showDetails(self):      
+      print(self.make, self.model)
+
+
+c = Car('Suzuki', 'Baleno')
+c.showDetails()
+
+
+super() : It is the instance of super class
+
+     
+   
+  
+
+
+
+
+
